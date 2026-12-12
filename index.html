@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://destinystoriess.com/images/og-image.jpg">
 <link rel="canonical" href="https://destinystoriess.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%236B1E2E'/%3E%3Cpath d='M5 17h14M6 17l-1-7 4 3 3-6 3 6 4-3-1 7' fill='none' stroke='%23E6C98A' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Destiny Storiess","founder":{"@type":"Person","name":"Nishtha Sud","jobTitle":"Astro-Numerologist & Vastu Consultant"},"telephone":"+91-98733-15752","email":"destinystoriess@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Sector 27, Noida","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Destiny Storiess","founder":{"@type":"Person","name":"Nishtha Sud","jobTitle":"Astro-Numerologist & Vastu Consultant"},"telephone":"+91-98733-15752","email":"destinystoriess@gmail.com","address":{"@type":"PostalAddress","streetAddress":"11, GF, Parsvnath Plaza, Sector 27","addressLocality":"Noida","postalCode":"201301","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Tiro+Devanagari+Hindi&family=Martel:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -350,8 +350,7 @@ background:radial-gradient(circle at 82% 20%,rgba(230,201,138,.2),transparent 42
 .sv-card{display:flex;flex-direction:column;align-items:center;cursor:pointer}
 .sv-no{position:absolute;top:20px;left:26px;font:italic 600 22px/1 var(--serif);color:var(--g)}
 .sv-tag{display:block;font:600 12px/1.2 var(--sans)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--gt);margin:0 0 10px!important}
-.sv-card>p:not([class]){flex:1}
-.sv-meta{font:500 13px/1 var(--sans)!important;color:var(--gt);margin:0 0 20px!important;opacity:.85}
+.sv-card>p:not([class]){flex:1;margin-bottom:24px}
 .sv-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--m);background:transparent;color:var(--m);font:600 14px/1 var(--sans);cursor:pointer;transition:background .35s,color .35s}
 .sv-btn svg{width:16px;height:16px;transition:transform .4s var(--ease)}
 .sv-card:hover .sv-btn{background:var(--m);color:#fff}.sv-card:hover .sv-btn svg{transform:translateX(4px)}
@@ -389,13 +388,12 @@ background:radial-gradient(circle at 82% 20%,rgba(230,201,138,.2),transparent 42
  .svc{padding:52px 0 44px}.svc .eyebrow{font-size:11px;letter-spacing:.12em;line-height:1.5;text-align:center}
  .sv-card{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:16px;align-items:start;text-align:left;padding:22px 18px 20px}
  .sv-card>*{grid-column:2}
- .sv-card .ico{grid-column:1;grid-row:1/span 5;width:60px;height:60px;margin:0}
+ .sv-card .ico{grid-column:1;grid-row:1/span 4;width:60px;height:60px;margin:0}
  .sv-card .ico svg{width:30px;height:30px}
  .sv-no{top:18px;left:auto;right:18px;font-size:18px}
  .sv-tag{font-size:10.5px!important;margin:4px 0 6px!important;padding-right:30px}
  .sv-card h3{font-size:25px;margin:0}
- .sv-card>p:not([class]){font-size:14px;line-height:1.5;margin:6px 0 10px}
- .sv-meta{font-size:12px!important;margin:0 0 14px!important}
+ .sv-card>p:not([class]){font-size:14px;line-height:1.5;margin:6px 0 14px}
  .sv-btn{justify-self:start;min-height:40px;padding:0 18px;font-size:13px}
  .sv-g h4{font-size:11.5px}.sv-it{font-size:14.5px}
 }
@@ -478,8 +476,13 @@ background:radial-gradient(circle at 82% 20%,rgba(230,201,138,.2),transparent 42
 .final p{position:relative;font-size:18px;margin:18px auto 34px;max-width:30em}
 .final .ctas{justify-content:center;position:relative}
 /* footer */
-footer{background:#F1E5DA;border-top:1px solid var(--line);padding:64px 0 28px;font-size:15px}
-.fgrid4{display:grid;grid-template-columns:1.4fr 1fr 1.3fr;gap:40px}
+footer{background:#F1E5DA;border-top:1px solid var(--line);padding:40px 0 28px;font-size:15px}
+.fgrid4{display:grid;grid-template-columns:280px 150px 215px minmax(0,1fr);gap:40px 32px}
+.fmap iframe{display:block;width:100%;height:290px;border:1px solid #E2D3C5;border-radius:16px;background:var(--cr2)}
+@media(max-width:1099px){.fgrid4{grid-template-columns:minmax(280px,1.2fr) minmax(0,1fr) minmax(0,1.3fr);gap:40px 28px}.fmap{grid-column:1/-1}.fmap iframe{height:340px}}
+/* keep the footer line clear of the floating WhatsApp button */
+@media(min-width:761px) and (max-width:1420px){.fbot{padding-right:84px}}
+@media(max-width:760px){footer{padding:32px 0 100px}.fgrid4{grid-template-columns:1fr 1fr}.fgrid4>:first-child{grid-column:1/-1}}
 footer h4{font:600 14px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gt);margin:0 0 16px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 footer a{text-decoration:none}footer a:hover{color:var(--m)}
@@ -511,7 +514,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--m)}
 @media(max-width:640px){
  section{padding:76px 0}.hero{padding:100px 0 24px}.calc{padding:52px 0 32px}
  .head{margin-bottom:36px}.eyebrow::after,.center .eyebrow::before{width:28px}.hero .eyebrow::after{display:none}
- .fgrid,.fgrid4{grid-template-columns:1fr}
+ .fgrid,.fgrid4{grid-template-columns:minmax(0,1fr)}.fmap iframe{height:320px}
  .hero .ctas .btn{flex:1 1 100%}.hero .eyebrow{letter-spacing:.08em;font-size:12px}
  footer{padding-bottom:100px}.fbot{flex-direction:column;gap:8px}
  .res{grid-template-columns:1fr;justify-items:center;text-align:center}.ln{justify-content:center}.mean p{margin-inline:auto}
@@ -526,6 +529,78 @@ footer a{text-decoration:none}footer a:hover{color:var(--m)}
  .fab{right:16px;bottom:16px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* welcome book popup */
+.bk{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;overflow:hidden;color:var(--tx)}
+.bk[open]{display:grid;place-items:center}
+.bk::backdrop{background:rgba(46,20,26,.66);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html.bk-lock{overflow:hidden}
+.bk-book{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);width:min(940px,calc(100vw - 96px));height:min(560px,calc(100dvh - 64px));outline:none}
+.bk-book>*{grid-row:1;min-width:0}
+.bk-bd{background:linear-gradient(125deg,#7A2335,var(--m) 45%,var(--md));box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.bk-bd.l,.bk-pg.l{grid-column:1;transform-origin:100% 50%}
+.bk-bd.r,.bk-pg.r,.bk-cv{grid-column:2;transform-origin:0 50%}
+.bk-bd.l{border-radius:14px 0 0 14px}.bk-bd.r{border-radius:0 14px 14px 0}
+.bk-pg{position:relative;z-index:1;visibility:hidden;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;padding:28px 40px;background-color:#FFFDFB}
+.bk-pg.on{visibility:visible}
+.bk-pg>:first-child{margin-top:auto}.bk-pg>:last-child{margin-bottom:auto}
+.bk-pg.l{margin:10px 0 10px 12px;border-radius:6px 0 0 6px;background-image:linear-gradient(270deg,rgba(74,20,32,.2),rgba(74,20,32,.05) 5%,transparent 14%);box-shadow:-1px 0 0 #E3D5CB,-3px 0 0 #F4EAE0,-4px 0 0 #E3D5CB}
+.bk-pg.r{margin:10px 12px 10px 0;border-radius:0 6px 6px 0;background-image:linear-gradient(90deg,rgba(74,20,32,.2),rgba(74,20,32,.05) 5%,transparent 14%);box-shadow:1px 0 0 #E3D5CB,3px 0 0 #F4EAE0,4px 0 0 #E3D5CB}
+.bk-pg.c{align-items:center;text-align:center}
+.bk-eb{font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gt)}
+.bk h2{font-size:clamp(32px,3.6vw,44px);margin:12px 0 0}
+.bk label{display:block;font-size:15px;margin:28px 0 10px}
+.bk input{display:block;width:100%;height:54px;border-radius:999px;border:1.5px solid #B9A08F;background:#fff;color:var(--ink);padding:0 22px;font:16px var(--sans);-webkit-appearance:none;appearance:none}
+.bk input:focus{border-color:var(--m);outline:2px solid rgba(107,30,46,.25);outline-offset:1px}
+.bk form .btn{width:100%;margin-top:12px}
+.bk-er{min-height:22px;margin-top:8px;font-size:14px;color:#A3222F}
+.bk-tc{position:relative;flex:none;display:grid;place-items:center;width:168px;aspect-ratio:5/7;border-radius:14px;border:1.5px solid var(--g);background:linear-gradient(160deg,#842a3d,#4A1420);color:var(--g);box-shadow:0 24px 40px -24px rgba(74,20,32,.8)}
+.bk-tc::before{content:"";position:absolute;inset:8px;border:1px solid rgba(230,201,138,.45);border-radius:9px}
+.bk-tc svg{width:76%}
+.bk-tc b{font:600 92px/1 var(--serif);color:var(--gl);font-variant-numeric:lining-nums}
+.bk-tc i{position:absolute;top:18px;font:400 22px/1 "Segoe UI Symbol","Noto Sans Symbols",serif}
+.bk-tc small{position:absolute;bottom:20px;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.bk-ht{font-size:15px;max-width:24em;margin-top:24px}
+.bk-st{margin-top:22px}.bk .hint{color:var(--tx);font-size:15px}
+.bk .ln{justify-content:center}.bk .ln:last-child{margin-bottom:0}.bk .op{color:#7A6560}
+.bk .ch{background:var(--cr2);color:var(--m)}.bk .ch.eq{background:var(--g);color:#3A1520}
+.bk-pg h3{font-size:32px;color:var(--m);font-variant-numeric:lining-nums}
+.bk-tl{font:italic 500 20px/1.4 var(--serif);color:var(--ink);margin-top:10px}
+.bk-mt{display:grid;gap:10px;margin:20px 0 24px;padding:16px 0;border-block:1px solid var(--line);font-size:14px}
+.bk-mt div{display:flex;align-items:center;justify-content:space-between;gap:12px}.bk-mt b{font-weight:600;color:var(--ink);text-align:right}.bk-mt span{display:inline-flex;align-items:center;gap:8px}
+.bk-pg .btn+.btn{margin-top:10px}
+.bk-re{align-self:center;min-height:44px;margin-top:6px;padding:0 12px;border:0;background:none;color:var(--m);font:500 14px/1 var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.bk-mn{display:none}.bk-mn+h3{margin-top:auto}
+.bk-cv{position:relative;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3.4vh,28px);padding:40px 32px 40px 50px;text-align:center;border-radius:4px 14px 14px 4px;color:var(--gl);background:linear-gradient(90deg,rgba(0,0,0,.34),rgba(255,255,255,.07) 4%,rgba(0,0,0,.16) 7%,transparent 11%),radial-gradient(circle at 70% 20%,rgba(230,201,138,.2),transparent 50%),linear-gradient(125deg,#7A2335,var(--m) 45%,var(--md))}
+.bk-cv::before,.bk-cv::after{content:"";position:absolute;border:1px solid rgba(230,201,138,.7);border-radius:8px;inset:20px 20px 20px 38px}
+.bk-cv::after{inset:27px 27px 27px 45px;border-color:rgba(230,201,138,.3)}
+.bk-cv svg{width:min(44%,160px);max-height:38%;color:var(--g)}
+.bk-cv small{order:-1;font:600 clamp(13px,4.2vw,17px)/1 var(--serif);letter-spacing:.14em}
+.bk-cv b{font:600 clamp(27px,3.4vw,38px)/1.1 var(--serif);color:#FBF3EA;max-width:8.5em;text-wrap:balance}
+.bk-cv em{font:italic 500 clamp(17px,5.4vw,21px)/1.2 var(--serif)}
+.bk-cv{border:0;margin:0;width:100%;height:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bk-cv:focus-visible{outline:2px solid var(--gl);outline-offset:4px}
+.bk-tp{font:600 14px/1 var(--sans);letter-spacing:.04em;padding:12px 22px;border:1px solid rgba(230,201,138,.75);border-radius:999px;color:var(--gl);transition:background .3s,color .3s;animation:bkTp 2s ease-in-out infinite}
+.bk-cv:hover .bk-tp{background:var(--gl);color:var(--md)}
+@keyframes bkTp{50%{box-shadow:0 0 0 7px rgba(230,201,138,.16)}}
+@media(prefers-reduced-motion:reduce){.bk-tp{animation:none}}
+@media(max-height:480px){.bk-cv{gap:10px;padding-block:30px}.bk-cv svg{max-height:26%}.bk-tp{padding:9px 18px}}
+.bk:not(.go) .bk-bd.l,.bk:not(.go) .bk-pg.l{visibility:hidden}
+.bk.open .bk-cv{display:none}
+.bk-x{position:absolute;z-index:9;top:-16px;right:-16px;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid var(--g);background:#FFFDFB;color:var(--m);display:grid;place-items:center;cursor:pointer;transition:background .3s,color .3s}
+.bk-pg:focus{outline:none}
+.bk-x:hover{background:var(--m);color:#fff}.bk-x svg{width:20px;height:20px}
+@media(max-width:760px){
+ .bk-book{grid-template-columns:minmax(0,1fr);width:min(400px,calc(100vw - 40px));height:min(560px,calc(100dvh - 72px))}
+ .bk-bd.r,.bk-pg.l,.bk-pg.r,.bk-cv{grid-column:1}
+ .bk-bd.l,.bk-pg.r[data-s="0"],.bk-pg.l[data-s="1"]{display:none}
+ .bk-bd.r{border-radius:4px 14px 14px 4px}
+ .bk-pg.l,.bk-pg.r{margin:8px 10px 8px 0;padding:24px 22px 20px 28px;border-radius:0 6px 6px 0;transform-origin:0 50%;background-image:linear-gradient(90deg,rgba(74,20,32,.2),rgba(74,20,32,.05) 5%,transparent 14%);box-shadow:1px 0 0 #E3D5CB,3px 0 0 #F4EAE0,4px 0 0 #E3D5CB}
+ .bk-cv b{font-size:clamp(23px,7.7vw,32px)}.bk h2{font-size:34px}.bk-x{top:-18px;right:-8px}
+ .bk-mn{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+ .bk-mn>b{flex:none;display:grid;place-items:center;width:64px;height:84px;border-radius:10px;border:1.5px solid var(--g);background:linear-gradient(160deg,#842a3d,#4A1420);color:var(--gl);font:600 48px/1 var(--serif);font-variant-numeric:lining-nums}
+ .bk-mn .hint{margin-bottom:6px!important}.bk-mn .ln{justify-content:flex-start;margin-bottom:5px;font-size:13px}.bk-mn .ch{min-width:24px;height:25px}
+ .bk-mn+h3{margin-top:0}.bk-pg h3{font-size:27px}.bk-tl{font-size:18px;margin-top:6px}.bk-mt{margin:14px 0 16px;padding:12px 0;gap:6px}.bk-pg .btn{min-height:48px;padding:0 16px}
+}
 </style>
 </head>
 <body>
@@ -534,7 +609,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--m)}
 
 <header class="hdr">
  <div class="wrap">
-  <a class="logo" href="#top" aria-label="Destiny Storiess home"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M4.2 18.5 3 8.5l5 4 4-7 4 7 5-4-1.2 10"/><circle cx="12" cy="4.6" r=".9"/><circle cx="3" cy="7.6" r=".7"/><circle cx="21" cy="7.6" r=".7"/></svg>Destiny Storiess</a>
+  <a class="logo" href="/" aria-label="Destiny Storiess home"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M4.2 18.5 3 8.5l5 4 4-7 4 7 5-4-1.2 10"/><circle cx="12" cy="4.6" r=".9"/><circle cx="3" cy="7.6" r=".7"/><circle cx="21" cy="7.6" r=".7"/></svg>DESTINY STORIESS</a>
   <nav id="nav" aria-label="Main">
    <ul>
     <li><a href="#top" class="act">Home</a></li>
@@ -686,9 +761,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--m)}
   </div>
   <div class="sv-stage">
   <div class="svc-grid">
-   <article class="card sv-card"><span class="sv-no">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg></div><p class="sv-tag">The art of numbers</p><h3>Numerology</h3><p>Discover the vibrations behind your number and personality.</p><p class="sv-meta">4 categories · 17 services</p><button class="sv-btn" type="button" aria-controls="sp-num">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
-   <article class="card sv-card"><span class="sv-no">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><path d="M2.8 11.2 12 3.5l9.2 7.7"/><path d="M5.5 9.2v11.3h13V9.2"/><circle cx="12" cy="15" r="3.3"/><path d="M12 10.6v1.1M12 18.3v1.1M7.6 15h1.1M15.3 15h1.1M12 15l1.6-1.6"/></svg></div><p class="sv-tag">The science of spaces</p><h3>Vastu</h3><p>Aligning your surroundings with the principles of directions, elements and energies.</p><p class="sv-meta">4 categories · 20 services</p><button class="sv-btn" type="button" aria-controls="sp-vas">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
-   <article class="card sv-card"><span class="sv-no">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><circle cx="12" cy="12" r="5.2"/><ellipse cx="12" cy="12" rx="10.2" ry="3.3" transform="rotate(-24 12 12)"/><path d="M19 2.8v2.8M17.6 4.2h2.8"/></svg></div><p class="sv-tag">The science of planets</p><h3>Astrology</h3><p>Understand your planetary influences and discover the possibilities written in your stars.</p><p class="sv-meta">2 categories · 12 services</p><button class="sv-btn" type="button" aria-controls="sp-ast">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+   <article class="card sv-card"><span class="sv-no">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg></div><p class="sv-tag">The art of numbers</p><h3>Numerology</h3><p>Discover the vibrations behind your number and personality.</p><button class="sv-btn" type="button" aria-controls="sp-num">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+   <article class="card sv-card"><span class="sv-no">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><path d="M2.8 11.2 12 3.5l9.2 7.7"/><path d="M5.5 9.2v11.3h13V9.2"/><circle cx="12" cy="15" r="3.3"/><path d="M12 10.6v1.1M12 18.3v1.1M7.6 15h1.1M15.3 15h1.1M12 15l1.6-1.6"/></svg></div><p class="sv-tag">The science of spaces</p><h3>Vastu</h3><p>Aligning your surroundings with the principles of directions, elements and energies.</p><button class="sv-btn" type="button" aria-controls="sp-vas">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+   <article class="card sv-card"><span class="sv-no">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.2"><circle cx="12" cy="12" r="5.2"/><ellipse cx="12" cy="12" rx="10.2" ry="3.3" transform="rotate(-24 12 12)"/><path d="M19 2.8v2.8M17.6 4.2h2.8"/></svg></div><p class="sv-tag">The science of planets</p><h3>Astrology</h3><p>Understand your planetary influences and discover the possibilities written in your stars.</p><button class="sv-btn" type="button" aria-controls="sp-ast">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
   </div>
   <div class="sv-panels">
    <div class="sp" id="sp-num" role="region" aria-label="Numerology services" hidden><div class="sp-box"><div class="sp-top"><button class="sp-back" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All services</button><div class="sp-tabs" role="group" aria-label="Switch service"><button type="button" data-go="sp-num" aria-pressed="false">Numerology</button><button type="button" data-go="sp-vas" aria-pressed="false">Vastu</button><button type="button" data-go="sp-ast" aria-pressed="false">Astrology</button></div></div><div class="sp-head"><div><span class="sv-tag">01 · The art of numbers</span><h3>Numerology services</h3><p class="sp-sub">Discover the vibrations behind your number and personality.</p></div><a class="btn btn-p" href="#contact" data-svc="Numerology">Book Numerology <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="sp-grid"><div class="sv-g"><h4>Personal Numerology</h4><ul><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Personality & Strength Analysis"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-person"/></svg></i><span>Personality &amp; Strength Analysis</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Personal Numerology Blueprint"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-grid"/></svg></i><span>Personal Numerology Blueprint</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Lucky Numbers & Personal Year Analysis"><i class="sv-b t" aria-hidden="true">7</i><span>Lucky Numbers &amp; Personal Year Analysis</span></a></li></ul></div><div class="sv-g"><h4>Name &amp; Identity</h4><ul><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Newborn Baby Name Selection"><i class="sv-b t" aria-hidden="true">B</i><span>Newborn Baby Name Selection</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Signature Name Design & Branding"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-pen"/></svg></i><span>Signature Name Design &amp; Branding</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Name Correction & Alignment"><i class="sv-b t" aria-hidden="true">Aa</i><span>Name Correction &amp; Alignment</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Signature Analysis"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-sign"/></svg></i><span>Signature Analysis</span></a></li></ul></div><div class="sv-g"><h4>Business &amp; Brand Numerology</h4><ul><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Business Name Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-building"/></svg></i><span>Business Name Numerology</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Corporate Name Analysis"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-briefcase"/></svg></i><span>Corporate Name Analysis</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Brand Name & Logo Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-diamond"/></svg></i><span>Brand Name &amp; Logo Numerology</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Business Partnership Compatibility"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-link"/></svg></i><span>Business Partnership Compatibility</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Brand Identity & Number Alignment"><i class="sv-b t" aria-hidden="true">#</i><span>Brand Identity &amp; Number Alignment</span></a></li></ul></div><div class="sv-g"><h4>Personal Number Alignment</h4><ul><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Mobile Number Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-phone"/></svg></i><span>Mobile Number Numerology</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Vehicle Number Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-car"/></svg></i><span>Vehicle Number Numerology</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="House Number Analysis"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-door"/></svg></i><span>House Number Analysis</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Marriage Compatibility Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-rings"/></svg></i><span>Marriage Compatibility Numerology</span></a></li><li><a class="sv-it" href="#contact" data-svc="Numerology" data-item="Relationship Numerology"><i class="sv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><use href="#si-heart"/></svg></i><span>Relationship Numerology</span></a></li></ul></div></div><p class="sp-note">Tap any service to enquire about it.</p></div></div>
@@ -756,7 +831,7 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
    <ul class="cinfo">
     <li data-r=".1"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 4.8 4.8l1.4-2.2 4.3 1.7V17a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 3 5.7a2 2 0 0 1 2-2.2z"/></svg></span><a href="tel:+919873315752">+91 98733 15752</a></li>
     <li data-r=".15"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></span><a href="mailto:destinystoriess@gmail.com">destinystoriess@gmail.com</a></li>
-    <li data-r=".2"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Sector 27, Noida</li>
+    <li data-r=".2"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>11, GF, Parsvnath Plaza,<br>Sector 27, Noida 201301</span></li>
    </ul>
   </div>
   <form class="fcard" id="cform" novalidate data-r=".1">
@@ -792,7 +867,7 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
  <div class="wrap">
   <div class="fgrid4">
    <div>
-    <a class="logo" href="#top"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M4.2 18.5 3 8.5l5 4 4-7 4 7 5-4-1.2 10"/><circle cx="12" cy="4.6" r=".9"/><circle cx="3" cy="7.6" r=".7"/><circle cx="21" cy="7.6" r=".7"/></svg>Destiny Storiess</a>
+    <a class="logo" href="/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18.5h18M4.2 18.5 3 8.5l5 4 4-7 4 7 5-4-1.2 10"/><circle cx="12" cy="4.6" r=".9"/><circle cx="3" cy="7.6" r=".7"/><circle cx="21" cy="7.6" r=".7"/></svg>DESTINY STORIESS</a>
     <p style="margin-top:14px;max-width:24em">Astro-Numerology &amp; Vastu by Nishtha Sud. Clarity for your life, your spaces and your work.</p>
    </div>
    <div>
@@ -801,19 +876,44 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
    </div>
    <div>
     <h4>Get in touch</h4>
-    <ul><li><a href="tel:+919873315752">+91 98733 15752</a></li><li><a href="mailto:destinystoriess@gmail.com">destinystoriess@gmail.com</a></li><li>Sector 27, Noida</li></ul>
+    <ul><li><a href="tel:+919873315752">+91 98733 15752</a></li><li><a href="mailto:destinystoriess@gmail.com">destinystoriess@gmail.com</a></li><li>11, GF, Parsvnath Plaza,<br>Sector 27, Noida 201301</li></ul>
    </div>
+   <div class="fmap"><iframe src="https://www.google.com/maps?q=Destiny+Storiess,+Parsvnath+Plaza,+Sector+27,+Noida&amp;z=16&amp;output=embed" title="Map showing Destiny Storiess, Parsvnath Plaza, Sector 27, Noida" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
   <div class="fbot">
    <span>Guidance is for personal insight; results may vary.</span>
    <span class="jai">Jai Guruji</span>
-   <span>© 2026 Destiny Storiess</span>
+   <span>© 2026 DESTINY STORIESS</span>
   </div>
  </div>
 </footer>
 
 <a class="fab" href="https://wa.me/919873315752" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 20.4 4.8 16A8.6 8.6 0 1 1 8 19.2z"/><path d="M9 8.4c.3-.6.7-.6 1-.5l.8 1.8c.1.3 0 .5-.2.7l-.5.5a5.6 5.6 0 0 0 2.5 2.5l.5-.5c.2-.2.4-.3.7-.2l1.8.8c.2.3.1.8-.5 1.1-.8.4-2 .5-3.6-.4a8 8 0 0 1-2.8-2.8c-.9-1.6-.6-2.8-.3-3.6z"/></svg></a>
 
+<!-- welcome book popup -->
+<dialog class="bk" id="book" aria-label="What does your birth date reveal?">
+ <div class="bk-book" tabindex="-1" autofocus>
+  <div class="bk-bd l"></div><div class="bk-bd r"></div>
+  <div class="bk-pg l on" data-s="0">
+   <div class="bk-eb">Free life path reading</div>
+   <h2>What does your birth date reveal?</h2>
+   <form id="bkf" novalidate>
+    <label for="bkd">Enter your date of birth</label>
+    <input id="bkd" type="date" required min="1900-01-01" aria-describedby="bke">
+    <button class="btn btn-p" type="submit">Reveal My Number <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="bk-er" id="bke" role="alert"></div>
+   </form>
+  </div>
+  <div class="bk-pg r c on" data-s="0">
+   <div class="bk-tc" data-sun></div>
+   <p class="bk-ht">Your Mulank, or root number, comes from the day you were born, reduced to a single digit. It reveals your basic personality.</p>
+  </div>
+  <div class="bk-pg l c" data-s="1" inert><div class="bk-tc"><i id="bkg" aria-hidden="true"></i><b id="bkn"></b><small>Mulank</small></div><div class="bk-st" id="bks"></div></div>
+  <div class="bk-pg r" data-s="1" id="bkr" tabindex="-1" inert></div>
+  <button class="bk-cv" type="button" data-sun aria-label="Open the book: The Destiny Story of Your Birth Date"><small>DESTINY STORIESS</small><b>The Destiny Story of Your Birth Date</b><em>The Script of Your Destiny</em><span class="bk-tp">Tap to open</span></button>
+  <button class="bk-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ </div>
+</dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -955,7 +1055,8 @@ const sw=cs=>'<span class="sw" aria-hidden="true">'+cs.map(c=>'<i style="backgro
 const waLink=k=>WA+'?text='+encodeURIComponent('Hi Nishtha, my Mulank is '+k+' ('+MUL[k].pl+'). I would like a personalised numerology consultation.');
 const burst=()=>{const w=$('.cardwrap');for(let i=0;i<18;i++){const s=document.createElement('span');s.className='spk';w.appendChild(s);const a=Math.random()*6.283,r=90+Math.random()*90;G.fromTo(s,{x:0,y:0,opacity:1,scale:1},{x:Math.cos(a)*r,y:Math.sin(a)*r,opacity:0,scale:.3,duration:1.1+Math.random()*.6,ease:'expo.out',onComplete:()=>s.remove()})}};
 const CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-const setRep=o=>{const b=$('.mopen',mean);mrep.classList.toggle('open',o);mrep.inert=!o;if(b){b.setAttribute('aria-expanded',o);$('span',b).textContent=o?'Hide full profile':'Read your full Mulank profile'}
+const setRep=(o,now)=>{const b=$('.mopen',mean);mrep.classList.toggle('open',o);mrep.inert=!o;if(b){b.setAttribute('aria-expanded',o);$('span',b).textContent=o?'Hide full profile':'Read your full Mulank profile'}
+ if(now)return;
  if(o&&anim)G.fromTo($$('.mq li,.mx>div,.mcta',mrin),{opacity:0,y:16},{opacity:1,y:0,duration:.7,stagger:.035,ease:'expo.out',delay:.15,clearProps:'opacity,transform'});
  setTimeout(()=>{if(ST)ST.refresh();if(o){const r=mrep.getBoundingClientRect();if(r.top>innerHeight*.7){if(lenis)lenis.scrollTo(mrep,{offset:-120,duration:1.2});else mrep.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}}},o?350:950)};
 const fill=k=>{const m=MUL[k];
@@ -969,13 +1070,23 @@ const fill=k=>{const m=MUL[k];
   +'<div class="mcta"><div><h5>Your numbers have a story. Let’s discover it.</h5><p>Your Mulank reveals your basic personality, but your complete numerology blueprint goes much deeper. Your Bhagyank, Name Number, personal year and planetary influences add further dimensions to your life journey, revealing more about your career, relationships, finances and personal growth.</p></div><a class="btn btn-g" target="_blank" rel="noopener" href="'+waLink(k)+'">Book your personalised consultation →</a></div>';
  $('.mopen',mean).addEventListener('click',e=>setRep(e.currentTarget.getAttribute('aria-expanded')!=='true'));
  $('#fg').textContent=m.g};
+const badDob=v=>!/^\d{4}-\d{2}-\d{2}$/.test(v)||v>inp.max||v<inp.min;
+const work=v=>{const d=String(+v.split('-')[2]);let cur=d.split(''),s=sumOf(cur);const lines=[[cur,s]];
+ while(s>9){cur=String(s).split('');s=sumOf(cur);lines.push([cur,s])}
+ return{s,html:'<p class="hint" style="margin-bottom:10px">Born on the '+ord(+d)+'</p>'+lines.map(([ds,t])=>'<div class="ln">'+ds.map((x,i)=>(i?'<span class="op">+</span>':'')+'<span class="ch">'+x+'</span>').join('')+'<span class="op">=</span><span class="ch eq">'+t+'</span></div>').join('')}};
+/* from the book: show the finished result and its open profile at once, with no card animation */
+const jump=(v,w)=>{inp.value=v;err.textContent='';out.innerHTML=w.html;num.textContent=w.s;fill(w.s);
+ if(anim){const band=$('.band');G.getTweensOf([band,card]).forEach(t=>{if(t.scrollTrigger){t.scrollTrigger.kill();t.progress(1).kill()}});
+  G.set(band,{clearProps:'clipPath,opacity'});G.set(card,{rotationY:180,rotationX:0,opacity:1});G.set(mean,{opacity:1,y:0})}
+ else card.classList.add('flip');
+ mrep.style.transition='none';setRep(true,true);if(ST)ST.refresh();
+ const y=mrep.getBoundingClientRect().top+scrollY-60;
+ if(lenis)lenis.scrollTo(y,{immediate:true,force:true});else scrollTo({top:y,behavior:'instant'});
+ requestAnimationFrame(()=>{mrep.style.transition=''})};
 $('#calc').addEventListener('submit',e=>{
  e.preventDefault();const v=inp.value;
- if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||v>inp.max){err.textContent='Please enter a valid date of birth.';inp.focus();return}
- err.textContent='';const d=String(+v.split('-')[2]);
- let cur=d.split(''),s=sumOf(cur);const lines=[[cur,s]];
- while(s>9){cur=String(s).split('');s=sumOf(cur);lines.push([cur,s])}
- out.innerHTML='<p class="hint" style="margin-bottom:10px">Born on the '+ord(+d)+'</p>'+lines.map(([ds,t])=>'<div class="ln">'+ds.map((x,i)=>(i?'<span class="op">+</span>':'')+'<span class="ch">'+x+'</span>').join('')+'<span class="op">=</span><span class="ch eq">'+t+'</span></div>').join('');
+ if(badDob(v)){err.textContent='Please enter a valid date of birth.';inp.focus();return}
+ err.textContent='';const{s,html}=work(v);out.innerHTML=html;
  setRep(false);fill(s);
  if(anim){
   go.disabled=true;G.killTweensOf(card);
@@ -990,6 +1101,59 @@ $('#calc').addEventListener('submit',e=>{
    .to(mean,{opacity:1,y:0,duration:.8,ease:'expo.out'},'-=1.2');
  }else{num.textContent=s;card.classList.add('flip')}
 });
+
+const lockPage=()=>{document.body.style.paddingRight=innerWidth-document.documentElement.clientWidth+'px';document.documentElement.classList.add('bk-lock');if(lenis)lenis.stop()};
+const freePage=()=>{document.documentElement.classList.remove('bk-lock');document.body.style.paddingRight='';if(lenis)lenis.start()};
+/* welcome book: appears closed on load, a tap opens the cover, submitting turns the page to the result */
+{const bk=$('#book'),b=$('.bk-book',bk),cv=$('.bk-cv',bk),bi=$('#bkd'),be=$('#bke'),br=$('#bkr');
+ if(bk.showModal){
+ const two=matchMedia('(min-width:761px)'),pg=(i,c)=>$('.bk-pg.'+c+'[data-s="'+i+'"]',bk),all=$$('.bk-pg',bk),P=1800;
+ let at=0,tl=null,k=0;
+ const sun=$('.face.back svg').cloneNode(true);sun.setAttribute('aria-hidden','true');$$('[data-sun]',bk).forEach(x=>x.prepend(sun.cloneNode(true)));
+ bi.max=inp.max;
+ const rest=i=>{at=i;if(G)G.set(all,{clearProps:'all'});all.forEach(p=>{const o=+p.dataset.s===i;p.classList.toggle('on',o);p.inert=!o})};
+ const turn=(i,done)=>{if(tl&&tl.isActive())return;const fwd=i>at,o=at,end=()=>{rest(i);done&&done()};
+  if(!anim){end();return}
+  all.forEach(p=>p.classList.add('on'));tl=G.timeline({onComplete:end});
+  if(two.matches){const x=pg(o,fwd?'r':'l'),y=pg(i,fwd?'l':'r'),d=fwd?1:-1;G.set([x,y],{zIndex:4,transformPerspective:P});G.set(y,{rotationY:90*d});
+   tl.to(x,{rotationY:-90*d,duration:.5,ease:'power2.in'}).to(y,{rotationY:0,duration:.6,ease:'power2.out'})}
+  else{const x=fwd?pg(o,'l'):pg(i,'l');G.set(x,{zIndex:4,transformPerspective:P});
+   fwd?tl.to(x,{rotationY:-100,duration:.85,ease:'power2.inOut'}).to(x,{opacity:0,duration:.2},'-=.2'):tl.fromTo(x,{rotationY:-100},{rotationY:0,duration:.85,ease:'power2.inOut'})}};
+ const open=()=>{if(bk.open||$('#nav').classList.contains('open'))return;
+  lockPage();
+  bk.showModal();all.forEach(p=>p.inert=true);
+  if(anim)tl=G.timeline().fromTo(b,{xPercent:two.matches?-25:0,y:70,scale:.88,opacity:0},{y:0,scale:1,opacity:1,duration:.9,ease:'expo.out'})};
+ /* the closed book waits for a tap on its cover */
+ let gone=false;
+ const unfold=()=>{if(gone)return;gone=true;const end=()=>{bk.classList.add('go','open');rest(0);b.focus({preventScroll:true})};
+  if(!anim){end();return}
+  const lf=[$('.bk-bd.l',bk),pg(0,'l')],w=two.matches;if(tl)tl.progress(1);G.killTweensOf(cv);bk.classList.add('go');
+  tl=G.timeline({onComplete:()=>{G.set([b,cv,lf],{clearProps:'all'});end()}});
+  G.set(cv,{transformPerspective:P});if(w)G.set(lf,{rotationY:90,transformPerspective:P});
+  tl.to(cv,{rotationY:w?-90:-100,duration:w?.7:1,ease:w?'power2.in':'power2.inOut'},0);
+  if(w)tl.to(b,{xPercent:0,duration:1.4,ease:'power2.inOut'},0).to(lf,{rotationY:0,duration:.7,ease:'power2.out'},.7);
+  else tl.to(cv,{opacity:0,duration:.25},'-=.25')};
+ cv.addEventListener('click',unfold);
+ if(anim&&fine){cv.addEventListener('mouseenter',()=>{if(!gone)G.to(cv,{rotationY:-14,transformPerspective:P,duration:.6,ease:'power2.out'})});cv.addEventListener('mouseleave',()=>{if(!gone)G.to(cv,{rotationY:0,duration:.6,ease:'power2.out'})})}
+ two.addEventListener('change',()=>{if(anim&&!gone)G.set(b,{xPercent:two.matches?-25:0})});
+ const shut=()=>{bk.close();tidy()};
+ const tidy=()=>{if(tl)tl.kill();freePage()};
+ bk.addEventListener('close',tidy);
+ $('.bk-x',bk).addEventListener('click',shut);
+ bk.addEventListener('mousedown',e=>{if(e.target===bk)shut()});
+ $('#bkf').addEventListener('submit',e=>{e.preventDefault();const v=bi.value;
+  if(badDob(v)){be.textContent='Please enter a valid date of birth.';bi.focus();return}
+  if(tl&&tl.isActive())return;
+  be.textContent='';const w=work(v),m=MUL[k=w.s];
+  $('#bkn').textContent=k;$('#bkg').textContent=m.g;$('#bks').innerHTML=w.html;
+  br.innerHTML='<div class="bk-mn"><b>'+k+'</b><div>'+w.html+'</div></div><h3>Mulank '+k+' · '+esc(m.pl)+'</h3><p class="bk-tl">'+esc(m.t)+'</p>'
+   +'<div class="bk-mt"><div>Birth dates <b>'+esc(m.d)+'</b></div><div>Lucky colour <span>'+sw(m.c[1])+'<b>'+m.c[0]+'</b></span></div></div>'
+   +'<button class="btn btn-p" type="button">Read your full Mulank profile</button><a class="btn btn-o" target="_blank" rel="noopener" href="'+waLink(k)+'">Book a consultation →</a><button class="bk-re" type="button">Try another date</button>';
+  br.scrollTop=0;
+  $('.btn-p',br).addEventListener('click',()=>{shut();jump(v,w)});
+  $('.bk-re',br).addEventListener('click',()=>turn(0,()=>bi.focus({preventScroll:true})));
+  turn(1,()=>br.focus({preventScroll:true}))});
+ setTimeout(open,anim?1100:300)}}
 
 /* service links pre-select the form */
 /* about: carousel + tabs */
