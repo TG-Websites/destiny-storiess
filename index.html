@@ -526,7 +526,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--m)}
  .sline{top:38px;bottom:38px;left:37px;right:auto;width:2px;height:auto}.sline i{transform:scaleY(var(--p));transform-origin:top}
  .step{display:grid;grid-template-columns:76px 1fr;column-gap:20px;align-items:start}.step .ic{margin:0;grid-row:span 3}.step p{margin:6px 0 0}
  .fbot{justify-content:center;text-align:center}
- .fab{right:16px;bottom:16px}
+ .fab{right:12px;bottom:12px;width:46px;height:46px}.fab svg{width:22px;height:22px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* welcome book popup */
@@ -571,19 +571,25 @@ html.bk-lock{overflow:hidden}
 .bk-re{align-self:center;min-height:44px;margin-top:6px;padding:0 12px;border:0;background:none;color:var(--m);font:500 14px/1 var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .bk-mn{display:none}.bk-mn+h3{margin-top:auto}
 .bk-cv{position:relative;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3.4vh,28px);padding:40px 32px 40px 50px;text-align:center;border-radius:4px 14px 14px 4px;color:var(--gl);background:linear-gradient(90deg,rgba(0,0,0,.34),rgba(255,255,255,.07) 4%,rgba(0,0,0,.16) 7%,transparent 11%),radial-gradient(circle at 70% 20%,rgba(230,201,138,.2),transparent 50%),linear-gradient(125deg,#7A2335,var(--m) 45%,var(--md))}
-.bk-cv::before,.bk-cv::after{content:"";position:absolute;border:1px solid rgba(230,201,138,.7);border-radius:8px;inset:20px 20px 20px 38px}
+.bk-cv::before,.bk-cv::after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(230,201,138,.7);border-radius:8px;inset:20px 20px 20px 38px}
 .bk-cv::after{inset:27px 27px 27px 45px;border-color:rgba(230,201,138,.3)}
-.bk-cv svg{width:min(44%,160px);max-height:38%;color:var(--g)}
+.bk-cv svg{width:min(44%,160px);max-height:30%;color:var(--g)}
 .bk-cv small{order:-1;font:600 clamp(13px,4.2vw,17px)/1 var(--serif);letter-spacing:.14em}
 .bk-cv b{font:600 clamp(27px,3.4vw,38px)/1.1 var(--serif);color:#FBF3EA;max-width:8.5em;text-wrap:balance}
-.bk-cv em{font:italic 500 clamp(17px,5.4vw,21px)/1.2 var(--serif)}
-.bk-cv{border:0;margin:0;width:100%;height:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.bk-cv:focus-visible{outline:2px solid var(--gl);outline-offset:4px}
-.bk-tp{font:600 14px/1 var(--sans);letter-spacing:.04em;padding:12px 22px;border:1px solid rgba(230,201,138,.75);border-radius:999px;color:var(--gl);transition:background .3s,color .3s;animation:bkTp 2s ease-in-out infinite}
-.bk-cv:hover .bk-tp{background:var(--gl);color:var(--md)}
+.bk-cv em{font:italic 500 clamp(20px,6.3vw,27px)/1.2 var(--serif);white-space:nowrap}
+@media(min-width:761px) and (max-width:900px){.bk-cv em{font-size:23px}}
+.bk-cv{border:0;margin:0;width:100%;height:100%;-webkit-tap-highlight-color:transparent}
+.bk-cv b[lang]{font-size:clamp(42px,3.7vw,54px);line-height:1.05;max-width:none;white-space:nowrap}
+.bk-tp:focus-visible{outline:2px solid var(--gl);outline-offset:4px}
+.bk-go{display:flex;justify-content:center;gap:12px}
+.bk-tp{background:none;cursor:pointer;white-space:nowrap;min-height:42px;font:600 14px/1 var(--sans);letter-spacing:.04em;padding:12px 22px;border:1px solid rgba(230,201,138,.75);border-radius:999px;color:var(--gl);transition:background .3s,color .3s;animation:bkTp 2s ease-in-out infinite}
+.bk-sv{animation:none}
+.bk-tp:hover{background:var(--gl);color:var(--md)}
 @keyframes bkTp{50%{box-shadow:0 0 0 7px rgba(230,201,138,.16)}}
 @media(prefers-reduced-motion:reduce){.bk-tp{animation:none}}
-@media(max-height:480px){.bk-cv{gap:10px;padding-block:30px}.bk-cv svg{max-height:26%}.bk-tp{padding:9px 18px}}
+@media(max-height:480px){.bk-cv b[lang]{font-size:31px}.bk-cv em{font-size:22px}.bk-cv{gap:10px;padding-block:30px}.bk-cv svg{max-height:20%}.bk-tp{padding:9px 18px;min-height:38px}}
+@media(max-width:400px),(min-width:761px) and (max-width:900px){.bk-go{gap:8px}.bk-tp{padding:0 15px;font-size:13px;letter-spacing:.01em}}
+@media(max-width:350px){.bk-tp{padding:0 10px;font-size:12px;letter-spacing:0}}
 .bk:not(.go) .bk-bd.l,.bk:not(.go) .bk-pg.l{visibility:hidden}
 .bk.open .bk-cv{display:none}
 .bk-x{position:absolute;z-index:9;top:-16px;right:-16px;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid var(--g);background:#FFFDFB;color:var(--m);display:grid;place-items:center;cursor:pointer;transition:background .3s,color .3s}
@@ -595,7 +601,7 @@ html.bk-lock{overflow:hidden}
  .bk-bd.l,.bk-pg.r[data-s="0"],.bk-pg.l[data-s="1"]{display:none}
  .bk-bd.r{border-radius:4px 14px 14px 4px}
  .bk-pg.l,.bk-pg.r{margin:8px 10px 8px 0;padding:24px 22px 20px 28px;border-radius:0 6px 6px 0;transform-origin:0 50%;background-image:linear-gradient(90deg,rgba(74,20,32,.2),rgba(74,20,32,.05) 5%,transparent 14%);box-shadow:1px 0 0 #E3D5CB,3px 0 0 #F4EAE0,4px 0 0 #E3D5CB}
- .bk-cv b{font-size:clamp(23px,7.7vw,32px)}.bk h2{font-size:34px}.bk-x{top:-18px;right:-8px}
+ .bk-cv b[lang]{font-size:clamp(34px,11.6vw,50px)}.bk h2{font-size:34px}.bk-x{top:-18px;right:-8px}
  .bk-mn{display:flex;align-items:center;gap:16px;margin-bottom:16px}
  .bk-mn>b{flex:none;display:grid;place-items:center;width:64px;height:84px;border-radius:10px;border:1.5px solid var(--g);background:linear-gradient(160deg,#842a3d,#4A1420);color:var(--gl);font:600 48px/1 var(--serif);font-variant-numeric:lining-nums}
  .bk-mn .hint{margin-bottom:6px!important}.bk-mn .ln{justify-content:flex-start;margin-bottom:5px;font-size:13px}.bk-mn .ch{min-width:24px;height:25px}
@@ -756,7 +762,7 @@ html.bk-lock{overflow:hidden}
  <div class="wrap">
   <div class="head center">
    <div class="eyebrow">Our services · The Signature Collection</div>
-   <h2 data-r>Three sciences. One destiny.</h2>
+   <h2 data-r>Guiding Every Dimension of Your Life.</h2>
    <p class="sub" data-r=".1">Every number has a vibration, every planet has a story and every space has an influence. Choose a path to see its personalised services.</p>
   </div>
   <div class="sv-stage">
@@ -881,7 +887,7 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
    <div class="fmap"><iframe src="https://www.google.com/maps?q=Destiny+Storiess,+Parsvnath+Plaza,+Sector+27,+Noida&amp;z=16&amp;output=embed" title="Map showing Destiny Storiess, Parsvnath Plaza, Sector 27, Noida" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
   <div class="fbot">
-   <span>Guidance is for personal insight; results may vary.</span>
+   <span>Ancient Wisdom, Thoughtful Guidance, Meaningful Living.</span>
    <span class="jai">Jai Guruji</span>
    <span>© 2026 DESTINY STORIESS</span>
   </div>
@@ -891,12 +897,12 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
 <a class="fab" href="https://wa.me/919873315752?text=Hi%20Nishtha%2C%20I%20visited%20the%20Destiny%20Storiess%20website%20and%20would%20like%20to%20know%20more%20about%20your%20consultations." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 20.4 4.8 16A8.6 8.6 0 1 1 8 19.2z"/><path d="M9 8.4c.3-.6.7-.6 1-.5l.8 1.8c.1.3 0 .5-.2.7l-.5.5a5.6 5.6 0 0 0 2.5 2.5l.5-.5c.2-.2.4-.3.7-.2l1.8.8c.2.3.1.8-.5 1.1-.8.4-2 .5-3.6-.4a8 8 0 0 1-2.8-2.8c-.9-1.6-.6-2.8-.3-3.6z"/></svg></a>
 
 <!-- welcome book popup -->
-<dialog class="bk" id="book" aria-label="What does your birth date reveal?">
+<dialog class="bk" id="book" aria-label="The Destiny Storiess of Your Birth Date">
  <div class="bk-book" tabindex="-1" autofocus>
   <div class="bk-bd l"></div><div class="bk-bd r"></div>
   <div class="bk-pg l on" data-s="0">
    <div class="bk-eb">Free life path reading</div>
-   <h2>What does your birth date reveal?</h2>
+   <h2>The Destiny Storiess of Your Birth Date</h2>
    <form id="bkf" novalidate>
     <label for="bkd">Enter your date of birth</label>
     <input id="bkd" type="date" required min="1900-01-01" aria-describedby="bke">
@@ -910,7 +916,7 @@ Thank you, Nishtha, for your exceptional service and life-changing predictions!<
   </div>
   <div class="bk-pg l c" data-s="1" inert><div class="bk-tc"><i id="bkg" aria-hidden="true"></i><b id="bkn"></b><small>Mulank</small></div><div class="bk-st" id="bks"></div></div>
   <div class="bk-pg r" data-s="1" id="bkr" tabindex="-1" inert></div>
-  <button class="bk-cv" type="button" data-sun aria-label="Open the book: The Destiny Story of Your Birth Date"><small>DESTINY STORIESS</small><b>The Destiny Story of Your Birth Date</b><em>The Script of Your Destiny</em><span class="bk-tp">Tap to open</span></button>
+  <div class="bk-cv" data-sun><small>DESTINY STORIESS</small><b lang="hi-Latn">Apna Bhagya<br>Janiye</b><em>The Script of Your Destiny</em><div class="bk-go"><button class="bk-tp" type="button">Tap to open</button><button class="bk-tp bk-sv" type="button">Our Services</button></div></div>
   <button class="bk-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
  </div>
 </dialog>
@@ -1123,7 +1129,7 @@ const freePage=()=>{document.documentElement.classList.remove('bk-lock');documen
   lockPage();
   bk.showModal();all.forEach(p=>p.inert=true);
   if(anim)tl=G.timeline().fromTo(b,{xPercent:two.matches?-25:0,y:70,scale:.88,opacity:0},{y:0,scale:1,opacity:1,duration:.9,ease:'expo.out'})};
- /* the closed book waits for a tap on its cover */
+ /* the closed book opens only from its Tap to open button */
  let gone=false;
  const unfold=()=>{if(gone)return;gone=true;const end=()=>{bk.classList.add('go','open');rest(0);b.focus({preventScroll:true})};
   if(!anim){end();return}
@@ -1133,9 +1139,10 @@ const freePage=()=>{document.documentElement.classList.remove('bk-lock');documen
   tl.to(cv,{rotationY:w?-90:-100,duration:w?.7:1,ease:w?'power2.in':'power2.inOut'},0);
   if(w)tl.to(b,{xPercent:0,duration:1.4,ease:'power2.inOut'},0).to(lf,{rotationY:0,duration:.7,ease:'power2.out'},.7);
   else tl.to(cv,{opacity:0,duration:.25},'-=.25')};
- cv.addEventListener('click',unfold);
- if(anim&&fine){cv.addEventListener('mouseenter',()=>{if(!gone)G.to(cv,{rotationY:-14,transformPerspective:P,duration:.6,ease:'power2.out'})});cv.addEventListener('mouseleave',()=>{if(!gone)G.to(cv,{rotationY:0,duration:.6,ease:'power2.out'})})}
- two.addEventListener('change',()=>{if(anim&&!gone)G.set(b,{xPercent:two.matches?-25:0})});
+ cv.addEventListener('click',e=>{if(!e.target.closest('.bk-sv')){if(e.target.closest('.bk-tp'))unfold();return}
+  toSvc()});
+ if(anim&&fine){const tp=$('.bk-tp',cv);tp.addEventListener('mouseenter',()=>{if(!gone)G.to(cv,{rotationY:-8,transformPerspective:P,duration:.6,ease:'power2.out'})});tp.addEventListener('mouseleave',()=>{if(!gone)G.to(cv,{rotationY:0,duration:.6,ease:'power2.out'})})}
+ const toSvc=()=>{shut();const t=$('#services');if(lenis)lenis.scrollTo(t,{offset:-68,immediate:true,force:true});else scrollTo({top:t.getBoundingClientRect().top+scrollY-68,behavior:'instant'})}
  const shut=()=>{bk.close();tidy()};
  const tidy=()=>{if(tl)tl.kill();freePage()};
  bk.addEventListener('close',tidy);
@@ -1148,10 +1155,10 @@ const freePage=()=>{document.documentElement.classList.remove('bk-lock');documen
   $('#bkn').textContent=k;$('#bkg').textContent=m.g;$('#bks').innerHTML=w.html;
   br.innerHTML='<div class="bk-mn"><b>'+k+'</b><div>'+w.html+'</div></div><h3>Mulank '+k+' · '+esc(m.pl)+'</h3><p class="bk-tl">'+esc(m.t)+'</p>'
    +'<div class="bk-mt"><div>Birth dates <b>'+esc(m.d)+'</b></div><div>Lucky colour <span>'+sw(m.c[1])+'<b>'+m.c[0]+'</b></span></div></div>'
-   +'<button class="btn btn-p" type="button">Read your full Mulank profile</button><a class="btn btn-o" target="_blank" rel="noopener" href="'+waLink(k)+'">Book a consultation →</a><button class="bk-re" type="button">Try another date</button>';
+   +'<button class="btn btn-p" type="button">Read your full Mulank profile</button><a class="btn btn-o" target="_blank" rel="noopener" href="'+waLink(k)+'">Book a consultation →</a><button class="bk-re" type="button">Explore Our Services</button>';
   br.scrollTop=0;
   $('.btn-p',br).addEventListener('click',()=>{shut();jump(v,w)});
-  $('.bk-re',br).addEventListener('click',()=>turn(0,()=>bi.focus({preventScroll:true})));
+  $('.bk-re',br).addEventListener('click',toSvc);
   turn(1,()=>br.focus({preventScroll:true}))});
  setTimeout(open,anim?1100:300)}}
 
